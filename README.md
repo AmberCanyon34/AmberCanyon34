@@ -1,16 +1,29 @@
-## Hi there 👋
+# Howdy, I'm AmberCanyon34
 
-<!--
-**AmberCanyon34/AmberCanyon34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · Currently learning Elixir
 
-Here are some ideas to get you started:
+I'm a hobbyist developer. Creating with code. Writing from Zagreb.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Away from the keyboard
+
+- Loves origami and meditation
+- Happiest with a coffee and a blank page
+
+## About me
+
+- 🌱 Learning Indonesian and Bulgarian
+- 🎯 Interested in type systems and APIs
+
+## Things I build with
+
+- Haskell, Python, Go & Rust, HTML & CSS, C, Python & Django
+
+## Random fact
+
+- ⚡ I read changelogs for fun.
+
+## Spoken languages
+
+- Learning Turkish
+
+_Always happy to talk shop._
